@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Surge Training — interval &amp; HIIT timer with a voice coach</title>
-  <meta name="description" content="Surge Training is a clean interval timer and bodyweight coach for HIIT, Tabata, AMRAP and circuits, with 141 no-equipment exercises, natural voice coaching and a 20 m beep test. iOS &amp; Android. Free, fully offline.">
+  <meta name="description" content="Surge Training is a clean interval timer and bodyweight coach for HIIT, Tabata, AMRAP and circuits, with 328 exercises — 152 of them needing no equipment at all — natural voice coaching and a 20 m beep test. Free on iPhone, fully offline.">
   <meta property="og:title" content="Surge Training">
-  <meta property="og:description" content="Interval &amp; HIIT timer with a natural voice coach, 141 no-equipment exercises and a 20 m beep test. Free, fully offline.">
+  <meta property="og:description" content="Interval &amp; HIIT timer with a natural voice coach, 328 exercises and a 20 m beep test. Free, fully offline.">
   <meta property="og:image" content="assets/feature.png">
   <meta property="og:url" content="https://illetro.com/surge/">
   <style>
@@ -37,6 +37,9 @@
       background: linear-gradient(135deg, var(--amber), var(--deep));
     }
     .badge small { display:block; font-weight:500; font-size:.72rem; opacity:.9; }
+    /* Not yet a link — reads as pending rather than as a button that does nothing. */
+    .badge-soon { background: none; color: var(--ink); opacity:.55; cursor: default;
+      border: 1.5px dashed rgba(42,26,18,.3); }
     .shots { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; margin: 34px 0 8px; }
     .shots img { width: 30%; max-width: 220px; min-width: 130px; border-radius: 18px;
                  box-shadow: 0 8px 24px rgba(42,26,18,.22); border:1px solid rgba(222,63,24,.18); }
@@ -59,8 +62,10 @@
       <p class="sub">HIIT, Tabata, AMRAP and circuits — plus a 20&nbsp;m beep test. No equipment, no subscription.</p>
 
       <div class="badges">
-        <a class="badge" href="#">App Store<small>iPhone — coming soon</small></a>
-        <a class="badge" href="#">Google Play<small>Android — coming soon</small></a>
+        <!-- Region-less App Store link: Apple redirects it to the viewer's own
+             storefront, and on iOS hands off to the App Store app directly. -->
+        <a class="badge" href="https://apps.apple.com/app/id6795493411">App Store<small>iPhone — free</small></a>
+        <a class="badge badge-soon">Google Play<small>Android — coming soon</small></a>
       </div>
 
       <div class="shots">
@@ -85,8 +90,9 @@
           matching exercises you can tweak, or tap a quick-start like Tabata 20/10.</li>
         <li>🗣️ <strong>Natural voice coaching</strong> — six on-device voices announce each move, count
           you in and cheer you on at the halfway, 80% and 90% marks. No internet needed.</li>
-        <li>🏋️ <strong>141 no-equipment exercises</strong> — for every muscle group, each with animated
-          guides and step-by-step form tips.</li>
+        <li>🏋️ <strong>328 exercises</strong> — 152 need nothing but you, and the rest add dumbbells,
+          kettlebells or a resistance band. Every muscle group, each with animated guides and
+          step-by-step form tips.</li>
         <li>⏱️ <strong>A timer you can read across the room</strong> — phase colours, beeps and haptics,
           with warm-ups and cool-down stretches that match what you're training.</li>
         <li>🏃 <strong>20&nbsp;m beep test</strong> — the proper accelerating cadence, a VO₂max estimate,
